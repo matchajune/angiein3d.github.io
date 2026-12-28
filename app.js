@@ -80,7 +80,7 @@
         }, 3000);
       }, function(error) {
         console.error('EmailJS send failed:', error);
-        alert('Sorry, your message could not be sent. Please email animaciond298@gmail.com directly.');
+        alert('Sorry, your message could not be sent. Please email hola.angiein3d@gmail.com directly.');
       }).finally(function() {
         submitBtn.disabled = false;
         submitBtn.textContent = 'Send Message';
